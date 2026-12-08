@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{@apply bg-slate-100 text-slate-900;} input,select,textarea{@apply border border-slate-300 rounded p-2 w-full bg-white;} button{@apply rounded bg-slate-800 text-white px-3 py-2 hover:bg-slate-700 disabled:opacity-50;} label{@apply block text-sm font-medium;} .panel{@apply bg-white rounded-xl shadow-sm p-4 mb-4;} th,td{@apply p-2 text-left border-b;} 
